@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>부서연의 홈페이지</title>
+    <style>
+        body { font-family: '맑은 고딕', sans-serif; margin: 0; padding: 0; }
+        header, footer { background: #f0f0f0; padding: 20px; text-align: center; }
+        nav a { margin: 0 10px; text-decoration: none; color: #007acc; }
+        section { padding: 40px; border-bottom: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>부서연의 홈페이지</h1>
+        <nav>
+            <a href="#section1">Section 1</a>
+            <a href="#section2">Section 2</a>
+            <a href="#section3">Section 3</a>
+            <a href="#section4">Section 4</a>
+        </nav>
+    </header>
+
+    <section id="section1">
+        <h2>Section 1: 과제 및 소스코드 목록</h2>
+        <ul>
+            <li><a href="assignments/assignment1.txt" target="_blank">과제 1 보고서</a></li>
+            <li><a href="source/code_example.py" target="_blank">예시 소스 코드</a></li>
+        </ul>
+    </section>
+
+    <section id="section2">
+        <h2>Section 2: 부서연의 이력서</h2>
+        <p><a href="resume.html" target="_blank">이력서 보기</a></p>
+    </section>
+
+    <section id="section3">
+        <h2>Section 3: Wix Table 스타일</h2>
+        <table border="1" cellpadding="8" cellspacing="0" style="width:100%; text-align:center;">
+            <tr><th>항목</th><th>내용</th></tr>
+            <tr><td>이름</td><td>부서연</td></tr>
+            <tr><td>생년월일</td><td>2004년 5월 15일</td></tr>
+            <tr><td>이메일</td><td>busayeon@example.com</td></tr>
+        </table>
+    </section>
+
+    <section id="section4">
+        <h2>Section 4: 방명록</h2>
+        <form>
+            이름: <input type="text" name="name"><br><br>
+            나이: <input type="number" name="age"><br><br>
+            성별: 
+            <input type="radio" name="gender" value="남성"> 남성
+            <input type="radio" name="gender" value="여성"> 여성<br><br>
+            생년월일: 
+            <input type="date" name="birth"><br><br>
+            이메일: <input type="email" name="email"><br><br>
+            비밀번호: <input type="password" name="password"><br><br>
+            좋아하는 점심 메뉴: <input type="text" name="menu"><br><br>
+            <input type="submit" value="제출">
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 부서연. All rights reserved.</p>
+    </footer>
+</body>
+</html>
